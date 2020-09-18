@@ -22,7 +22,9 @@ base
 |   └── SRR0000002.sra.filtered.fastq
 ├── bams
 │   ├── SRR0000001.sra.Aligned.sortedByCoord.out.bam
-|   └── SRR0000002.sra.Aligned.sortedByCoord.out.bam
+|   ├── SRR0000001.sra.Log.final.out
+|   ├── SRR0000001.sra.Log.out
+|   └── SRR0000002.sra.Aligned.sortedByCoord.out.bam + others
 ├── index
 │   ├── star
 |   |   └── SAindex + other files
@@ -34,13 +36,18 @@ base
 |   └── kallisto / ..
 ├── mappings
 |   ├── stringtie
-|   |   ├── SRR0000001 / ..
+|   |   ├── SRR0000001
+|   |   |   ├── SRR0000001_gene_expression.tsv + other files
+|   |   |   ├── SRR0000001.transcript_count_matrix.csv
+|   |   |   └── SRR0000001.gene_count_matrix.csv
 |   |   └── SRR0000002 / .. 
 |   ├── salmon
-|   |   ├── SRR0000001 / ..
+|   |   ├── SRR0000001
+|       |   └── quant.sf + other files and folders
 |   |   └── SRR0000002 / .. 
 |   └── kallisto
-|       ├── SRR0000001 / ..
+|       ├── SRR0000001 
+|       |   └── abundance.tsv + other files
 |       └── SRR0000002 / .. 
 ├── deseq2
 │   ├── star / .. 
@@ -49,4 +56,6 @@ base
 |   └── kallisto / ..
 └── logs
 ```
+
+Note: Above tree diagram is only for illustrative purposes, there might be more or less files based on your system and workflow.
 
