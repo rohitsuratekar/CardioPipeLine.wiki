@@ -21,10 +21,8 @@ base
 │   ├── SRR0000001.sra.filtered_2.fastq
 |   └── SRR0000002.sra.filtered.fastq
 ├── bams
-│   ├── SRR0000001.sra.Aligned.sortedByCoord.out.bam
-|   ├── SRR0000001.sra.Log.final.out
-|   ├── SRR0000001.sra.Log.out
-|   └── SRR0000002.sra.Aligned.sortedByCoord.out.bam + others
+│   ├── SRR0000001.sra.Aligned.sortedByCoord.out.bam + other log files
+|   └── SRR0000002.sra.Aligned.sortedByCoord.out.bam + other log files
 ├── index
 │   ├── star
 |   |   └── SAindex + other files
@@ -37,9 +35,7 @@ base
 ├── mappings
 |   ├── stringtie
 |   |   ├── SRR0000001
-|   |   |   ├── SRR0000001_gene_expression.tsv + other files
-|   |   |   ├── SRR0000001.transcript_count_matrix.csv
-|   |   |   └── SRR0000001.gene_count_matrix.csv
+|   |   |   └── SRR0000001_gene_expression.tsv + other files
 |   |   └── SRR0000002 / .. 
 |   ├── salmon
 |   |   ├── SRR0000001
@@ -50,10 +46,16 @@ base
 |       |   └── abundance.tsv + other files
 |       └── SRR0000002 / .. 
 ├── deseq2
-│   ├── star / .. 
-|   ├── stringtie / ..
-|   ├── salmon / ..
-|   └── kallisto / ..
+|   |   counts
+|   │   ├── star
+|   |   |   ├── SRR0000001.star.counts
+|   |   |   └── SRR0000001.star.counts.stat ...
+|   |   ├── stringtie 
+|   |   |   ├── SRR0000001.transcript_count_matrix.csv
+|   |   |   └── SRR0000001.gene_count_matrix.csv ...
+|   |   ├── salmon / ..
+|   |   └── kallisto / ..
+|   |
 └── logs
 ```
 
