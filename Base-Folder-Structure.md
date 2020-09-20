@@ -47,14 +47,14 @@ base
 |       └── SRR0000002 / .. 
 ├── deseq2
 |   |   counts
-|   │   ├── star
+|   │   ├── SRR0000001
 |   |   |   ├── SRR0000001.star.counts
-|   |   |   └── SRR0000001.star.counts.stat ...
-|   |   ├── stringtie 
-|   |   |   ├── SRR0000001.transcript_count_matrix.csv
-|   |   |   └── SRR0000001.gene_count_matrix.csv ...
-|   |   ├── salmon / ..
-|   |   └── kallisto / ..
+|   |   |   ├── SRR0000001.star.counts.stat
+|   |   |   ├── SRR0000001.stringtie.counts
+|   |   |   ├── SRR0000001.stringtie_transcripts.counts
+|   |   |   ├── SRR0000001.salmon.counts
+|   |   |   └── SRR0000001.kallisto.counts
+|   |   ├── SRR0000002 / ..
 |   |
 └── logs
 ```
