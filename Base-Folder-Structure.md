@@ -39,23 +39,32 @@ base
 |   |   └── SRR0000002 / .. 
 |   ├── salmon
 |   |   ├── SRR0000001
-|       |   └── quant.sf + other files and folders
+|   |   |   └── quant.sf + other files and folders
 |   |   └── SRR0000002 / .. 
 |   └── kallisto
 |       ├── SRR0000001 
 |       |   └── abundance.tsv + other files
 |       └── SRR0000002 / .. 
 ├── deseq2
-|   |   counts
-|   │   ├── SRR0000001
-|   |   |   ├── SRR0000001.star.counts
-|   |   |   ├── SRR0000001.star.counts.stat
+|   ├── counts
+|   |   ├── SRR0000001
+|   |   |   |── SRR0000001.star.counts
+|   |   |   |── SRR0000001.star.counts.stat
 |   |   |   ├── SRR0000001.stringtie.counts
 |   |   |   ├── SRR0000001.stringtie_transcripts.counts
 |   |   |   ├── SRR0000001.salmon.counts
 |   |   |   └── SRR0000001.kallisto.counts
-|   |   ├── SRR0000002 / ..
-|   |
+|   |   └── SRR0000002 / ..
+|   └── analysis
+|       ├── star
+|       |    ├── combined.counts
+|       |    ├── analysis.log
+|       |    └── DESeq2 analysis files and their combinations
+|       ├── salmon/...
+|       ├── stringtie/..
+|       └── kallisto/..
+├── quality_report.html
+├── quality_report_data/..
 └── logs
 ```
 
